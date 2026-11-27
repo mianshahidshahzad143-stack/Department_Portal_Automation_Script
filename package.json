@@ -1,0 +1,18 @@
+{
+  "name": "hsms-department-automation",
+  "version": "1.0.0",
+  "description": "Department-side HSMS automation: login per department, open scheme application, check documents, generate approval letter, logout.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "run": "node run-flow.js",
+    "install:browsers": "playwright install chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.64.1"
+  }
+}
